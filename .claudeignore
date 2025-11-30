@@ -1,0 +1,9 @@
+.env
+*.env
+.env.*
+secrets.toml
+credentials.json
+config.ini
+*.key
+*.pem
+*.p12
